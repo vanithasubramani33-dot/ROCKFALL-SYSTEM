@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Visible keyboard focus ring across the app */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #e8a532;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar for the control-room aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #586471;
+  border-radius: 8px;
+}
+
+@layer components {
+  .panel {
+    @apply bg-white dark:bg-basalt-900 border border-basalt-200 dark:border-basalt-800 rounded-xl shadow-panel;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-ochre-500 px-4 py-2.5 text-sm font-semibold text-basalt-950 transition-colors hover:bg-ochre-400 active:bg-ochre-600 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-basalt-300 dark:border-basalt-700 bg-transparent px-4 py-2.5 text-sm font-semibold text-basalt-700 dark:text-basalt-200 transition-colors hover:bg-basalt-100 dark:hover:bg-basalt-800;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-basalt-300 dark:border-basalt-700 bg-white dark:bg-basalt-900 px-3.5 py-2.5 text-sm text-basalt-900 dark:text-basalt-100 placeholder:text-basalt-400 focus:border-ochre-500 focus:ring-1 focus:ring-ochre-500 outline-none transition-colors;
+  }
+
+  .label-text {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-basalt-500 dark:text-basalt-400;
+  }
+}

@@ -1,0 +1,7 @@
+{"level":"error","message":"TypeError: logEvent is not a function","service":"rockfall-api","timestamp":"2026-06-18 06:46:11"}
+{"level":"error","message":"TypeError: logEvent is not a function","service":"rockfall-api","timestamp":"2026-06-18 06:46:34"}
+{"level":"info","message":"ravi.shankar@rockfall.com logged in","service":"rockfall-api","timestamp":"2026-06-18 06:48:05"}
+{"level":"info","message":"ravi.shankar@rockfall.com logged in","service":"rockfall-api","timestamp":"2026-06-18 06:48:48"}
+{"level":"info","message":"New user registered: vanitha02@gmail.com","service":"rockfall-api","timestamp":"2026-06-18 06:50:05"}
+{"level":"info","message":"Failed login attempt for vanitha02@gmail.com","service":"rockfall-api","timestamp":"2026-06-18 06:50:32"}
+{"level":"info","message":"vanitha02@gmail.com logged in","service":"rockfall-api","timestamp":"2026-06-18 06:51:17"}
